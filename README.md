@@ -87,4 +87,5 @@ API keys live only in Convex, never in the browser bundle, `.env.local` or this 
 
 ## Demo script
 
-[PITCH.md](PITCH.md) has the 4-minute stage demo, in Thai.
+- [PITCH-3MIN.md](PITCH-3MIN.md): a 3-minute pitch on the architecture and how Exa, Convex and AI work together, in English with a Thai translation.
+- [PITCH.md](PITCH.md): the 4-minute stage demo, in Thai.
