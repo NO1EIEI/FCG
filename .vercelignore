@@ -1,0 +1,6 @@
+.env*
+.next
+.convex
+node_modules
+tests
+*.tsbuildinfo

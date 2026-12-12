@@ -1,0 +1,35 @@
+{
+  "name": "fcg",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "convex:dev": "convex dev",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.mjs",
+    "test:live": "node --env-file=.env.local tests/demo.mjs"
+  },
+  "dependencies": {
+    "@convex-dev/rate-limiter": "^0.4.3",
+    "convex": "1.51.2",
+    "lucide-react": "^1.91.0",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tldts": "^7.6.7",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.3",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "convex-test": "^0.0.76",
+    "jsdom": "^31.2.0",
+    "tsx": "^4.23.15",
+    "typescript": "~5.9.3"
+  }
+}

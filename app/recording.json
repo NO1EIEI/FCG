@@ -1,0 +1,155 @@
+{
+  "rows": [
+    {
+      "communityFailed": false,
+      "docs": [
+        {
+          "date": null,
+          "domain": "tally.so",
+          "excerpt": "See your plan details Tally has two paid plans: Tally Pro and Tally Business. If you are a paid Tally customer, your account dashboard will have a `Pro` or `Business` tag, respectively. Free users can upgrade by clicking `Upgrade plan` in the sidebar. To upgrade from Tally Pro to Tally Business, go to `Settings` → `Billing` and click `Upgrade` plan. Billing method You can upgrade to Tally Pro or Tally Business using a (prepaid) credit card: You’re charged upfront for the month or year you're about to spend on your chosen plan. - Yearly billing ",
+          "image": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F4d524526-3331-473a-b919-96fae76d4053%2Ftally-help.jpg?table=block&id=2ce810ab-98d6-4015-93b2-7cc413c79b9d",
+          "title": "Billing and Payment information",
+          "url": "https://tally.so/help/billing-and-payment-info"
+        },
+        {
+          "date": null,
+          "domain": "tally.so",
+          "excerpt": "# Terms & Conditions Version 2.0 - 09/09/2024 ... Although the Tool is available for free use, you must subscribe to the paid version of the Tool (hereinafter “ PRO/Business Version”) in order to access all its features. ... 5. License & Limitations 1. The Tool made available by us, including all its functionalities, is Tally’s exclusive property. All rights in and to the Platform not expressly granted to the User in these General Terms and Conditions are reserved by us. 2. We hereby grant the User a personal, revocable, non-exclusive, non-tran",
+          "image": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F226dfe44-3580-4e07-a1c4-b287ee265fd5%2Ftally-help.jpg?table=block&id=4898b267-0327-428b-9466-14d18396e812",
+          "title": "Terms and conditions",
+          "url": "https://tally.so/help/terms-conditions"
+        }
+      ],
+      "price": {
+        "amount": "$29",
+        "date": null,
+        "domain": "tally.so",
+        "excerpt": "ss, you can spice things up with Tally Pro and Tally Business. Tally Pro - $29/mo Get access to power features such as removing Tally branding, custom domains, partial submissions, team collaboration and many more. Tally Pro Tally Business - $89/mo Unlock features tailored to the advanced needs of y",
+        "image": "https://www.notion.so/image/https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2Fa03a6625-ae23-4e0d-8df9-c5e578c380ea%2Ftally-pro.jpg?table=block&id=d9828aab-9914-4d2a-a8ee-31a43e947a50",
+        "rank": 3,
+        "title": "Tally plans and pricing explained",
+        "url": "https://tally.so/help/plans-and-pricing"
+      },
+      "priceFailed": false,
+      "site": {
+        "date": null,
+        "domain": "tally.so",
+        "excerpt": "# Payment forms Looking for a quick and simple way to sell products online? With Tally, you can build payment forms in minutes and collect credit card payments without a single line of code. Tally doesn't add any fees on top of Stripe's fees. ... What do I need to collect payments? To use the payment block, you need a free or Tally Pro account and a free Stripe account. Stripe is a payment processing platform that allows individuals and businesses to send and receive payments over the Internet. It provides a secure and easy-to-use interface for managing transactions, with many businesses using it for online payments. Tally integrates with Stripe to enable users to collect credit card payments through our forms. Payment fees All standard Stripe fees apply when using our Stripe Connect integration. This includes processing fees for payments, currency conversions (if applicable), and any additional charges set by Stripe based on your account or country. We do not add any extra fees on top of Stripe’s pricing. Create a payment form Type `/payment` to insert the payment block. Enter the price by simply typing the amount (or choose a calculated price or any other variable from the dropdown menu) and the currency of your product. If you don't find the currency you want, don't hesitate to contact us. Click `Connect with Stripe`. If you are new to Stripe, you need to create a (free) Stripe account before you can connect your payment form. In your published form, your respondents will see a secure payment view where they can enter their credit card details to pay for your product or service. Payments are processed if your respondent clicks the `Next` or `Submit` button in your form. When the payment is processed and the respondent returns to a previous page in the form, you will see the payment status `Payment received` in the form. View payments The payment data will be available both in Tally and in Stripe. Tally does not store credit card details for security reasons. You’ll find the total amount of collected payments per form in your dashboard. The payment details of each respondent are available in your Tally form `Submissions` and `Summary` tab. In the `Summary` tab, click the `↗️` icon to open payments in Stripe. In Stripe, you will see the payment and the form name in your Payments tab. Your form title will show in the Description tab. Calculate the price With Tally's calculated fields, you can calculate a price and update your payment form in real time based on your respondents’ answers. You could use this to: - Automatically calculate and update the price in your payment form - Apply a discount - Create a shopping basket on a checkout page - Calculate shipping costs Read more about how to create calculated fields for your payment forms. ... Can I test payments? It is not possible yet to use Stripe’s test cards to test the payment form, but you can upvote this feature here. To test the full flow, make a small payment with your own card. Use a low price for the test: if your payment block uses a calculated field as its price, change the value of that field. Otherwise, create the payment block with a low price and replace it with your real price after the test. The payment is processed when you click `Next` or `Submit`. Then check that it shows in the `Submissions` tab of your form and in the Payments tab in Stripe. This is a real payment in your own Stripe account, so standard Stripe fees apply. Can I create receipts or invoices for collected payments? Our Stripe integration automatically sends a receipt to the email address specified by your respondent. It does not automatically generate invoices. Stripe provides options to generate and send invoices after payment. ... Payments go ... Does Tally take a commission on payments? No. Only the standard Stripe fees apply. We do not add any extra fees on top of Stripe's pricing. Can I collect recurring payments? We don’t support collecting recurring payments. How do I change the price? It’s not possible to change the price of the payment block. You can set a new price by removing the payment block and creating a new one, following the process described in this article. If you want to be able to easily change the price, you can use a calculated field as input in your payment block. Changing the value of the calculated field will update the price in your payment block, without the need to re-connect with your Stripe account.",
+        "image": "https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2Fc7def46e-5b1b-431a-b65a-93222e53bf0d%2F64825157-e4eb-483d-94c7-16a0e76708ee%2FTally_Payment.jpg?table=block&id=d45fe071-5dec-4430-a0a1-e0faff717a90",
+        "title": "Secure Online Payment Forms | Free Form Builder | Tally",
+        "url": "https://tally.so/help/payment-forms"
+      },
+      "threads": []
+    },
+    {
+      "communityFailed": false,
+      "docs": [
+        {
+          "date": null,
+          "domain": "fillout.com",
+          "excerpt": "Fillout: the free Tally alternative # Fillout, a powerful Tally alternative Fillout is a powerful, free alternative to Tally for making forms, surveys and quizzes your audience will answer. Tally vs Fillout Hello! Looking for a powerful form builder? Or just curious to see what's out there? You might be weighing the pros and cons between Fillout and Tally. We've compiled this comparison to help you gauge which platform aligns with your needs. ## Comparing the free plans First, let's compare the free offerings of both services. On both free plans, your forms will have Fillout or Tally branding, respectively. The difference between the two lies in the number of responses supported per month and the depth of integration with platforms like Airtable, Notion and Monday.com: | | Fillout free | Tally free | | --- | --- | --- | | Unlimited forms | | | | Seats | Unlimited | Unlimited for $29/mo | | Responses | 1000/month | Unlimited | | Unlimited questions | | | | Self email notifications | | | | Hidden fields | | | | Unlimited file uploads | | 10 mb/file limit | | Native scheduling | | | | Workflows | | | | PDF Generation | | | | SOC 2 | | | | Manage form access | | | | Conditional logic | | | | Calculations | | | | Redirect on completion | $15/mo | | Both Fillout and Tally have very generous free tiers, especially compared to other form builders. Tally offers more responses/month for free (1000/month vs. unlimited), so if you have very high volume intake needs you may be better off with Tally. On the other hand, Fillout has deeper integrations with Airtable, Notion, HubSpot, SmartSuite and other databases and CRMs. Fillout offers all the basics to build and scale your forms on the free plan. What's more, if you sign up you'll have lifetime access to the free plan features - no strings attached. Learn more about the Fillout free plan and pricing here. ... ## Ok, but what about advanced features? The Fillout form builder makes it easy to build modern-looking forms quickly, while also supporting advanced use cases. Fillout offers two primary paid tiers, a starter tier for $15/month and a business tier for $75/month (paid annually). More details on the Fillout pricing page. Here's how some of the paid features stack up with Tally: | | Fillout | Tally | | --- | --- | --- | | Custom fonts | Pro | | | Workspaces | Free | $29/mo | | Custom domains | Business | | | Custom CSS | Pro | | | Partial submissions | Business | | | Meta pixel | Pro | | | No payment commission | Free | 29/mo | | Login forms | Starter | | | Respondent email notifications | Starter | 29/mo | | Calendly integration | Pro | | | Address autocomplete | Add-on | | | Enrichment | Add-on | | | Collect signatures | Starter | | | SMS & email verification | Add-on | | | Single Sign-On (SSO) | Enterprise | | Fillout also has an enterprise offering for companies with advanced security and form-building needs.",
+          "image": "https://static.fillout.com/fillout-og-image.png",
+          "title": "Fillout: the free Tally alternative",
+          "url": "https://www.fillout.com/vs/tally"
+        },
+        {
+          "date": null,
+          "domain": "fillout.com",
+          "excerpt": "# Make powerful payment forms Process payments from a form, with 0% added fees. Connect Fillout forms and Stripe. ## Common workflows Accept one-time, subscription or pay-what-you-want payments Create new Stripe customers when collecting payments Customize payment details and amount based on form calculations Accept ACH, credit card, Affirm and other payment methods ## Build any form with Fillout. Choose from 50+ flexible question types to make the form you need. Then, connect your form to Stripe.",
+          "image": "https://static.fillout.com/fillout-og-image.png",
+          "title": "Stripe form integration",
+          "url": "https://www.fillout.com/integrations/stripe"
+        },
+        {
+          "date": null,
+          "domain": "fillout.com",
+          "excerpt": "# Review your plan View and update your Fillout subscription plan, billing ... ## How subscription plans work Your subscription plan is shared across your organization, so everyone is automatically covered by the same plan. While all members use the same plan, admins can customize each member’s permissions to control their access and permissions. Only organization admins can view and manage the subscription plan. Fillout offers six plans: Free, Starter, Pro, Business, Team, and Enterprise. Click here to learn more about what each plan includes.",
+          "image": "https://fillout-005a867b.mintlify.site/help/_mintlify/api/og/v2?division=Your+Account&title=Review+your+plan&description=View+and+update+your+Fillout+subscription+plan%2C+billing+information%2C+and+invoices.&theme=8cd62c7fa42c0b54486ed4b6&signature=3996fa3bb73550222e0d101ff15913150ca177167ff127897bb766f9e5204881",
+          "title": "Review your plan - Fillout Help Center",
+          "url": "https://www.fillout.com/help/billing-and-payments"
+        }
+      ],
+      "price": {
+        "amount": "$0",
+        "date": null,
+        "domain": "fillout.com",
+        "excerpt": "e company for free. All-in-one plan to deploy apps and forms Free, forever $0/ month One flat fee, unlimited users Start free and upgrade based on your needs. Pay monthly or save with an annual plan. $0/ month Free forever #### What's included - Unlimited seats - Unlimited forms - 1000 responses/mo ",
+        "image": "https://static.fillout.com/fillout-og-image.png",
+        "rank": 3,
+        "title": "Fillout | Plans & Pricing",
+        "url": "https://www.fillout.com/pricing"
+      },
+      "priceFailed": false,
+      "site": {
+        "date": null,
+        "domain": "fillout.com",
+        "excerpt": "# Payment page Collect one-time, subscription payments, and user-defined amount via card, link wallet, US bank account, or Affirm with a Stripe-powered payment page. Set a dynamic product name and purchase amount based on user input, and optionally send a receipt. ## How to add a payment page Select a payment type Click + Add page and choose Payment. Select between the following types: - One-time - for single, non-recurring transactions - Subscription - for recurring transactions usually with a fixed price - Pay what you want - leave the amount up to the customer You can add a payment page anywhere in your form. Payment pages work on every Fillout plan, and Fillout doesn’t charge a fee for them. Stripe’s usual fees, like transaction costs, still apply. 2 Enter details Add the details of your payment page and click Connect to Stripe. To set what you’re selling, click the product under Product to open Edit product. From here you can choose the currency, and make the price and product name dynamic by clicking the plus icon or typing @ to reference a specific field. Expand image: Edit product dialog with the Product name and Price fields referencing form answers In this example, the product name and price will change per customer depending on their order. For a Subscription, Edit product also has a Price tab, where you choose a price you’ve already set up in your connected Stripe account. One-time and Pay what you want payments don’t use your Stripe products, so you set the product name and price in Fillout. The default payment method in new forms is through a card. You can give more options to your customers by adding more Payment methods through the left-hand panel. ... ## Test your live form without being charged Payment pages don’t work with Stripe sandboxes or test mode, so you can’t connect a test Stripe account to try them. Instead, test on your live form with a 100% off discount code: 1. In Stripe, create a 100% off coupon with a promotion code. 2. Turn on Allow discount codes on the payment page and publish the form. 3. Open the live form and enter the code at checkout. ... The submission is ... ## Offer several subscription tiers A subscription payment page uses one Stripe price. To offer several tiers, add a payment page for each tier and use page logic earlier in the form to send respondents to the right one. ... ## Supported payment methods The payment page accepts these payment methods: - Card - Link, Stripe’s saved payment details - US Bank Account - Affirm, which lets customers pay in installments. Affirm only works for one-time payments, so it isn’t available on subscriptions Choose the ones you want under Payment methods in the left-hand panel. You can remove Card, but at least one method has to be selected. If none is, the page uses card. Other methods you turn on in your Stripe account, such as Apple Pay, Google Pay or Klarna, don’t show on the payment page and can’t be added to it. ... ## When a submission is recorded A form with a payment page can’t move past the payment until Stripe responds. If a respondent abandons the payment or it’s declined, the response stays in progress and doesn’t trigger webhooks, Zapier, or other integrations. Some submissions come through without a completed charge: - Skipping the payment page - if page logic lets a respondent skip the payment page, that path submits without a payment. Keep the payment page on every path to the ending. - $0 checkouts - one-time payments that total 0, for example with a 100% discount code, submit with nothing charged. - Free trials - subscriptions with a free trial submit before anything is charged. - US bank account payments - these submit while the payment is still processing, before the money arrives. Fillout doesn’t update the payment status afterwards, so a submission stays even if the bank payment fails later. ### Payments on forms that need approval Stripe charges the respondent as soon as they pay on the payment page, before the form is submitted. If you review submissions afterwards, for example with an approval workflow, the money is already taken while the submission waits for a decision. Fillout can’t hold the payment and charge it only after approval. If you reject a submission, Fillout doesn’t refund the payment. Refund it from your Stripe dashboard. To avoid refunds, you can collect payment in a second step instead: once you approve someone, send them a separate form with the payment page.",
+        "image": "https://fillout-005a867b.mintlify.site/help/_mintlify/api/og/v2?division=Page+Types&title=Payment+page&description=Collect+one-time%2C+subscription+payments%2C+and+user-defined+amount+via+card%2C+link+wallet%2C+US+bank+account%2C+or+Affirm+with+a+Stripe-powered+payment+page.+Set+a+dyn&theme=8cd62c7fa42c0b54486ed4b6&signature=6e56bbc97849a47b2bf175ee0098cd673ea6073e1727d44d1ade6aaf5234efc4",
+        "title": "Payment page - Fillout Help Center",
+        "url": "https://www.fillout.com/help/payment-page"
+      },
+      "threads": []
+    }
+  ],
+  "language": "th",
+  "own": {
+    "date": null,
+    "domain": "tally.so",
+    "excerpt": "# Payment forms Looking for a quick and simple way to sell products online? With Tally, you can build payment forms in minutes and collect credit card payments without a single line of code. Tally doesn't add any fees on top of Stripe's fees. ... What do I need to collect payments? To use the payment block, you need a free or Tally Pro account and a free Stripe account. Stripe is a payment processing platform that allows individuals and businesses to send and receive payments over the Internet. It provides a secure and easy-to-use interface for managing transactions, with many businesses using it for online payments. Tally integrates with Stripe to enable users to collect credit card payments through our forms. Payment fees All standard Stripe fees apply when using our Stripe Connect integration. This includes processing fees for payments, currency conversions (if applicable), and any additional charges set by Stripe based on your account or country. We do not add any extra fees on top of Stripe’s pricing. Create a payment form Type `/payment` to insert the payment block. Enter the price by simply typing the amount (or choose a calculated price or any other variable from the dropdown menu) and the currency of your product. If you don't find the currency you want, don't hesitate to contact us. Click `Connect with Stripe`. If you are new to Stripe, you need to create a (free) Stripe account before you can connect your payment form. In your published form, your respondents will see a secure payment view where they can enter their credit card details to pay for your product or service. Payments are processed if your respondent clicks the `Next` or `Submit` button in your form. When the payment is processed and the respondent returns to a previous page in the form, you will see the payment status `Payment received` in the form. View payments The payment data will be available both in Tally and in Stripe. Tally does not store credit card details for security reasons. You’ll find the total amount of collected payments per form in your dashboard. The payment details of each respondent are available in your Tally form `Submissions` and `Summary` tab. In the `Summary` tab, click the `↗️` icon to open payments in Stripe. In Stripe, you will see the payment and the form name in your Payments tab. Your form title will show in the Description tab. Calculate the price With Tally's calculated fields, you can calculate a price and update your payment form in real time based on your respondents’ answers. You could use this to: - Automatically calculate and update the price in your payment form - Apply a discount - Create a shopping basket on a checkout page - Calculate shipping costs Read more about how to create calculated fields for your payment forms. ... Can I test payments? It is not possible yet to use Stripe’s test cards to test the payment form, but you can upvote this feature here. To test the full flow, make a small payment with your own card. Use a low price for the test: if your payment block uses a calculated field as its price, change the value of that field. Otherwise, create the payment block with a low price and replace it with your real price after the test. The payment is processed when you click `Next` or `Submit`. Then check that it shows in the `Submissions` tab of your form and in the Payments tab in Stripe. This is a real payment in your own Stripe account, so standard Stripe fees apply. Can I create receipts or invoices for collected payments? Our Stripe integration automatically sends a receipt to the email address specified by your respondent. It does not automatically generate invoices. Stripe provides options to generate and send invoices after payment. ... Payments go ... Does Tally take a commission on payments? No. Only the standard Stripe fees apply. We do not add any extra fees on top of Stripe's pricing. Can I collect recurring payments? We don’t support collecting recurring payments. How do I change the price? It’s not possible to change the price of the payment block. You can set a new price by removing the payment block and creating a new one, following the process described in this article. If you want to be able to easily change the price, you can use a calculated field as input in your payment block. Changing the value of the calculated field will update the price in your payment block, without the need to re-connect with your Stripe account.",
+    "image": "https://www.notion.so/image/https%3A%2F%2Fprod-files-secure.s3.us-west-2.amazonaws.com%2Fc7def46e-5b1b-431a-b65a-93222e53bf0d%2F64825157-e4eb-483d-94c7-16a0e76708ee%2FTally_Payment.jpg?table=block&id=d45fe071-5dec-4430-a0a1-e0faff717a90",
+    "title": "Secure Online Payment Forms | Free Form Builder | Tally",
+    "url": "https://tally.so/help/payment-forms"
+  },
+  "claimUrl": "https://www.fillout.com/vs/tally",
+  "checkedAt": 1797056881502,
+  "analysis": {
+    "available": true,
+    "finding": "fillout.com ระบุว่า tally.so ต้องใช้แผน 29/mo เพื่อไม่เสียค่าคอมมิชชัน แต่คู่มือ tally.so ระบุว่าใช้บัญชีฟรีได้และไม่บวกค่าธรรมเนียมเพิ่ม ค่าประมวลผล Stripe ยังมีอยู่",
+    "model": "Exa Answer + FCG rules",
+    "nextTest": "จัดทำแบบฟอร์มสัมภาษณ์ผู้ขาย 5 รายเพื่อสอบถามความต้องการใช้ฟีเจอร์สมาชิกรายเดือนเทียบกับการใช้งานชำระเงินครั้งเดียว หากผู้ขายส่วนใหญ่มีความต้องการใช้การสมัครสมาชิกสูง ควรพิจารณาพัฒนาระบบรองรับการชำระเงินต่อเนื่อง",
+    "objection": "ข้อเสนอนี้อาจไม่จำเป็นหากผู้ขายสามารถใช้ Stripe Payment Links เพื่อจัดการการสมัครสมาชิกได้โดยตรงโดยไม่ต้องอาศัยฟีเจอร์จากตัวฟอร์มเอง",
+    "oneTime": "ทดสอบข้อความ “ไม่เก็บค่าคอมมิชชันเพิ่มจาก Stripe” บนหน้าราคา tally.so ก่อนลดราคา วัดว่าผู้ขายเข้าใจค่าธรรมเนียมถูกต้องขึ้นหรือไม่",
+    "recurring": "tally.so ระบุว่ายังไม่รองรับการรับเงินซ้ำ ขณะที่ fillout.com รองรับ ทดลองเปิดรายชื่อผู้สนใจก่อนสร้างระบบจริง สัมภาษณ์ผู้ขาย 5 ราย ไปต่อเมื่อ 3 รายพบปัญหาซ้ำและ 2 รายยอมทดลอง",
+    "references": [
+      {
+        "domain": "tally.so",
+        "id": "S0_0",
+        "product": "tally.so",
+        "quote": "Tally doesn't add any fees on top of Stripe's fees.",
+        "url": "https://tally.so/help/payment-forms"
+      },
+      {
+        "domain": "fillout.com",
+        "id": "S1_0",
+        "product": "fillout.com",
+        "quote": "# Payment page Collect one-time, subscription payments, and user-defined amount via card, link wallet, US bank account, or Affirm with a Stripe-powered payment page.",
+        "url": "https://www.fillout.com/help/payment-page"
+      },
+      {
+        "domain": "fillout.com",
+        "id": "S1_2",
+        "product": "fillout.com",
+        "quote": "| No payment commission | Free | 29/mo",
+        "url": "https://www.fillout.com/vs/tally"
+      },
+      {
+        "domain": "tally.so",
+        "id": "S0_0",
+        "product": "tally.so",
+        "quote": "We don’t support collecting recurring payments.",
+        "url": "https://tally.so/help/payment-forms"
+      }
+    ],
+    "status": "conflicting",
+    "stopIf": "หยุดการพัฒนาหากผู้ขายทั้ง 5 รายระบุว่าฟีเจอร์การชำระเงินแบบครั้งเดียวเพียงพอต่อความต้องการและไม่มีแผนขยายธุรกิจสู่โมเดลสมาชิกรายเดือนในอนาคตอันใกล้",
+    "translation": {
+      "language": "en",
+      "finding": "fillout.com lists the 29/mo plan as required for commission-free payments on tally.so, but the tally.so guide says a free account works and adds no fees on top. Stripe processing fees still apply.",
+      "oneTime": "Test the message “No extra commission on top of Stripe” on the tally.so pricing page before cutting prices. Measure whether sellers understand the fees more accurately.",
+      "recurring": "tally.so says it does not support recurring payments yet, while fillout.com does. Open a waitlist before building it. Interview 5 sellers and proceed only if 3 face the problem repeatedly and 2 agree to a trial.",
+      "objection": "This may be unnecessary if sellers can manage subscriptions directly with Stripe Payment Links, without relying on a form feature.",
+      "nextTest": "Interview 5 sellers about their need for monthly subscriptions versus one-time payments. If most of them strongly need subscriptions, consider building recurring payment support.",
+      "stopIf": "Stop if all 5 sellers say one-time payments meet their needs and they have no near-term plan to move to a monthly subscription model."
+    }
+  }
+}
