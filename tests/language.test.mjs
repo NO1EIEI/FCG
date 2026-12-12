@@ -3,11 +3,11 @@ import test from "node:test";
 import { copy, parseLanguage } from "../lib/i18n.ts";
 import { notice } from "../lib/notices.ts";
 
-test("Thai is the default and unsupported preferences do not become locale codes", () => {
-  assert.equal(parseLanguage(), "th");
+test("English is the default and unsupported preferences do not become locale codes", () => {
+  assert.equal(parseLanguage(), "en");
   assert.equal(parseLanguage("th"), "th");
   assert.equal(parseLanguage("en"), "en");
-  assert.equal(parseLanguage("fr"), "th");
+  assert.equal(parseLanguage("fr"), "en");
 });
 
 test("English UI has matching sections and count labels", () => {

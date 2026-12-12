@@ -1,6 +1,6 @@
 export type Language = "th" | "en";
 export const languageCookie = "fcg-language";
-export const parseLanguage = (value?: string): Language => value === "en" ? "en" : "th";
+export const parseLanguage = (value?: string): Language => value === "th" ? "th" : "en";
 
 function dictionary(lang: Language) {
   const t = (th: string, en: string) => lang === "th" ? th : en;

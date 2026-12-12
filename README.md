@@ -27,7 +27,7 @@ Built for the Grok Bot Hackathon Chiang Mai, December 2026.
 
 ## Interface
 
-- Thai first, with a complete English version. Translated reports are labelled as AI translations, and quotes stay in their original language.
+- English on the first visit, with a complete Thai version. The language you pick is remembered. Translated reports are labelled as AI translations, and quotes stay in their original language.
 - Colours mark the kind of source: blue for official sites, violet for community, rose for competitor claims, green for verified quotes and orange for hypotheses.
 - Click a finished step in the step bar to look back at earlier answers and the competitor you chose.
 - Light or dark theme follows your system setting. The app works fully from the keyboard and respects reduced-motion settings.
