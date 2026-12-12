@@ -53,11 +53,12 @@ function forums(site: Source, focus: string, en: string, th: string) {
     : search(`${site.domain} ${focus} ${en}`, { includeDomains: domains });
 }
 
-async function inspect(site: Source, focus: string) {
+// locale: page text used only to pick community forums, e.g. the chosen candidate's excerpt.
+async function inspect(site: Source, focus: string, locale: Source = site) {
   const domain = site.domain;
   const [official, community] = await Promise.allSettled([
     search(`${domain} ${focus} official help documentation limitations pricing plans fees`, { includeDomains: [domain] }, true),
-    forums(site, focus, "user experience complaints limitations switched away alternatives",
+    forums(locale, focus, "user experience complaints limitations switched away alternatives",
       "รีวิว ปัญหา ประสบการณ์ใช้งาน ข้อจำกัด"),
   ]);
   const pages = official.status === "fulfilled" ? official.value : [];
@@ -183,7 +184,7 @@ export const work = internalAction({
         const ours = run.website ? inspect(own, focus) : Promise.resolve(ownerOnly);
         const theirs = Promise.all([
           readSite(rival, `${focus} pricing features limitations`).catch(() => null),
-          inspect(emptySite(rival, ""), focus),
+          inspect(emptySite(rival, ""), focus, run.candidates.find(candidate => candidate.url === rival)),
           run.claimUrl
             ? readSite(run.claimUrl, `Claims about ${own.domain} compared with ${rival}: ${focus}`).catch(() => null)
             : null,
