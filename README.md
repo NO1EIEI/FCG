@@ -84,8 +84,3 @@ API keys live only in Convex, never in the browser bundle, `.env.local` or this 
 - Each report uses at most 5 searches and 6 page reads, plus up to 3 pasted links.
 - Runs are rate-limited per deployment.
 - What you enter is saved in Convex and sent to Exa and OpenRouter for analysis. Don't enter confidential information.
-
-## Demo script
-
-- [PITCH-3MIN.md](PITCH-3MIN.md): a 3-minute pitch on the architecture and how Exa, Convex and AI work together, in English with a Thai translation.
-- [PITCH.md](PITCH.md): the 4-minute stage demo, in Thai.
