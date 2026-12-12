@@ -3,7 +3,6 @@
 import { ExternalLink } from "lucide-react";
 import { createContext, useContext, useState } from "react";
 import { copy, languageCookie, type Language } from "../lib/i18n";
-import { BrandMark } from "../components/BrandMark";
 
 const LanguageContext = createContext(copy.th);
 const ChooseContext = createContext<(next: Language) => void>(() => {});
@@ -38,7 +37,7 @@ export function Setup({ connected, settings }: { connected: boolean; settings: s
   const t = useLanguage();
   return <main className="setup-page">
     <section className="panel setup">
-      <div className="setup-top"><span className="brand"><BrandMark /><span><b>FCG</b><small>{t.tagline}</small></span></span><LanguageToggle /></div>
+      <div className="setup-top"><span className="brand"><span><b>FCG</b><small>{t.tagline}</small></span></span><LanguageToggle /></div>
       <h1>{t.setup}</h1>
       <p className="note">{t.setupHint}</p>
       <dl>

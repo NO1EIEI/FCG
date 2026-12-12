@@ -2,12 +2,11 @@
 
 import { Menu, Plus } from "lucide-react";
 import { useEffect, useState } from "react";
-import { BrandMark } from "../components/BrandMark";
 import { LanguageToggle, useLanguage } from "./language";
 
 export function Brand() {
   const t = useLanguage();
-  return <a className="brand" href="/"><BrandMark /><span><b>FCG</b><small>{t.tagline}</small></span></a>;
+  return <a className="brand" href="/"><span><b>FCG</b><small>{t.tagline}</small></span></a>;
 }
 
 export function AppShell({ sidebar, children }: { sidebar: React.ReactNode; children: React.ReactNode }) {

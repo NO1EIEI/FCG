@@ -49,7 +49,7 @@ Without an OpenRouter key, the verdict falls back to Exa Answer constrained by F
 
 ```text
 app/                 UI: research flow (workspace.tsx), report (research.tsx), recorded run (demo/)
-components/          Source cards and brand mark
+components/          Source cards
 convex/schema.ts     Data model
 convex/runs.ts       Mutations, access checks, rate limits
 convex/research.ts   Background pipeline: read, discover, collect evidence, analyse
